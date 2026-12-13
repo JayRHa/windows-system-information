@@ -33,7 +33,9 @@ git clone https://github.com/JayRHa/windows-system-information.git
 cd windows-system-information
 ```
 
-Entry points: [`scripts`](scripts).
+For a first look on a Windows desktop with Windows PowerShell 5.1 and WPF, inspect the bundled libraries and start `./Start-SystemInformationTool.ps1` from the clone. The [information view](assets/toolView.png) should show local device details. Close the window without choosing a support action. The installation wrapper is optional for this check.
+
+CI loads and closes the XAML window on a hosted Windows runner. Device-specific data, Start menu integration and support actions still require a managed Windows pilot.
 
 ## Installation
 
